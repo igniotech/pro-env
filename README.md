@@ -1,4 +1,4 @@
-# Project Environment Template Initializer (Pro-Env)
+# Project Environment Template Initializer (Pro Env)
 
 Copy the reusable files and agent resources stored under `templates/` into an existing project with a single Python script. 
 
@@ -27,13 +27,13 @@ All resources stored in the initializer's template directory will be replicated 
 **Windows (PowerShell)**
 
 ```powershell
-irm https://raw.githubusercontent.com/igniotech/Pro-Env/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/igniotech/pro-env/main/install.ps1 | iex
 ```
 
 **macOS / Linux**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/igniotech/Pro-Env/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/igniotech/pro-env/main/install.sh | bash
 ```
 
 ### Download and run manually
@@ -43,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/igniotech/Pro-Env/main/install.sh |
 Download:
 
 ```powershell
-irm https://raw.githubusercontent.com/igniotech/Pro-Env/main/install.ps1 -OutFile install.ps1
+irm https://raw.githubusercontent.com/igniotech/pro-env/main/install.ps1 -OutFile install.ps1
 ```
 
 Execute:
@@ -57,7 +57,7 @@ Execute:
 Download:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/igniotech/Pro-Env/main/install.sh
+curl -fsSLO https://raw.githubusercontent.com/igniotech/pro-env/main/install.sh
 ```
 
 Execute:
