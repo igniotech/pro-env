@@ -33,7 +33,7 @@ irm https://raw.githubusercontent.com/igniotech/pro-env/main/install.ps1 | iex
 **macOS / Linux**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/igniotech/pro-env/main/install.sh | bash
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/igniotech/pro-env/main/install.sh)"
 ```
 
 ### Download and run manually
@@ -68,10 +68,24 @@ bash install.sh
 
 Both methods download and run the initializer, which then prompts for the target project directory.
 
+### Installation limitations
+
+Direct installation uses the default templates and removes the downloaded source files afterward. To customize templates, modify the initializer, or reuse your own version, clone the repository instead.
+
+| | Direct installation | Repository clone |
+|---|---|---|
+| Downloads repository | Temporarily | Permanently |
+| Copies default templates | Yes | Yes |
+| Customize templates | No | Yes |
+| Modify initializer | No | Yes |
+| Reuse initializer | Download again | Run locally |
+| Requires Git | No | Yes |
+
 ## Requirements
 
-- Python 3.10 or newer
-- No third-party Python packages
+- Python 3.10 or newer.
+- No third-party Python packages.
+- Git is required only if you choose to clone the repository for local customization.
 
 # Included default environment
 
